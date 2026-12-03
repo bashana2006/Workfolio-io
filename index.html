@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bashana Mihindupriya | Turning Ideas into Visual Experiences</title>
+<meta name="description" content="Portfolio of Bashana Mihindupriya, graphic designer, photographer and web developer. Event work created with the Dharmapala Vidyalaya Photographic Art Society.">
+<meta property="og:title" content="Bashana Mihindupriya | Visual Experiences">
+<meta property="og:description" content="Dampal Seya, Annual Sports Meets, Blending Beatz, ROAR 26, Samanala Sankalana and more.">
+<meta property="og:image" content="assets/images/bashana-wide.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/lenis.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/landing.css">
+<script>try{var c=sessionStorage.getItem('dvWipe');if(c){document.documentElement.classList.add('arriving');document.documentElement.style.setProperty('--wipe',c)}}catch(e){}</script>
+</head>
+<body class="landing">
+
+<!-- Preloader (first visit only) -->
+<div class="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-name">Bashana Mihindupriya</span>
+    <span class="loader-count"><b>0</b>%</span>
+  </div>
+</div>
+
+<header class="nav">
+  <a class="nav-logo" href="#hero" aria-label="Back to top">Bashana<sup>&reg;</sup></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#craft">Craft</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="nav-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="menu" aria-hidden="false">
+  <a href="#about"><span>About</span></a>
+  <a href="#work"><span>Work</span></a>
+  <a href="#craft"><span>Craft</span></a>
+  <a href="#contact"><span>Contact</span></a>
+</div>
+
+<main>
+
+  <!-- 1. HERO: photo frame expands to full-bleed while headline splits -->
+  <section id="hero" class="hero">
+    <div class="hero-frame">
+      <img src="assets/images/bashana-wide.jpg" alt="Bashana Mihindupriya at work on a laptop during a school event" fetchpriority="high">
+    </div>
+    <h1 class="hero-title">
+      <span class="hero-line l1"><span class="mask"><span>Turning Ideas</span></span></span>
+      <span class="hero-line l2"><span class="mask"><span><em>into</em> Visual</span></span></span>
+      <span class="hero-line l3"><span class="mask"><span>Experiences.</span></span></span>
+    </h1>
+    <div class="hero-meta">
+      <p class="hero-roles"><span>Graphic Designer</span><i></i><span>Photographer</span><i></i><span>Web Developer</span></p>
+      <p class="hero-scroll"><span class="hero-scroll-line"></span>Scroll</p>
+    </div>
+  </section>
+
+  <!-- 2. STATEMENT: words light up as you scroll -->
+  <section class="statement">
+    <p class="eyebrow">&#9679; Dharmapala Vidyalaya Photographic Art Society</p>
+    <p class="statement-text" id="statementText">Every event has a story, and I tell it in light, colour and code. From the roar of a sports meet to the rhythm of a brass band, each project gets its own world, and its own page.</p>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section id="about" class="about">
+    <div class="about-grid">
+      <div class="about-media">
+        <div class="portrait" data-cursor>
+          <img src="assets/images/bashana-portrait.jpg" alt="Portrait of Bashana Mihindupriya" loading="lazy">
+        </div>
+        <p class="about-cap">Fig. 01 &mdash; Behind the screen, always.</p>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">&#9679; About me</p>
+        <h2 class="about-title"><span class="mask"><span>I&rsquo;m Bashana,</span></span><span class="mask"><span>a creator with</span></span><span class="mask"><span><em>three lenses.</em></span></span></h2>
+        <p class="about-p reveal">I&rsquo;m a graphic designer, photographer and web developer based in Sri Lanka. At the Dharmapala Vidyalaya Photographic Art Society I photograph and design the school&rsquo;s biggest moments, then build the websites that carry them to the public.</p>
+        <p class="about-p reveal">Each project on this site follows the visual theme of its event, because a sports meet and a warrior-themed concert should never look alike.</p>
+        <ul class="facts reveal">
+          <li><span>Based in</span><b>Sri Lanka</b></li>
+          <li><span>Disciplines</span><b>Design &middot; Photography &middot; Web</b></li>
+          <li><span>Society</span><b>Dharmapala Vidyalaya Photographic Art Society</b></li>
+        </ul>
+        <div class="counters reveal">
+          <div><b data-count="6" id="projCount">6</b><span>Featured projects</span></div>
+          <div><b data-count="3">3</b><span>Disciplines</span></div>
+          <div><b data-count="2">2</b><span>Sports meets covered</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WORK: pinned horizontal scroll of project cards -->
+  <section id="work" class="work">
+    <div class="work-pin">
+      <div class="work-head">
+        <p class="eyebrow">&#9679; Selected work</p>
+        <h2 class="work-title">Six events.<br><em>Six worlds.</em></h2>
+        <p class="work-hint">Scroll &rarr; open a project</p>
+      </div>
+      <div class="work-track" id="workTrack"></div>
+    </div>
+  </section>
+
+  <!-- 5. CRAFT: stacking cards -->
+  <section id="craft" class="craft">
+    <div class="craft-head">
+      <p class="eyebrow">&#9679; The craft</p>
+      <h2 class="craft-title">What I <em>make.</em></h2>
+    </div>
+    <div class="stack">
+      <article class="cap">
+        <span class="cap-n">01</span>
+        <h3>Graphic Design</h3>
+        <p>Posters, tickets, social media artwork and event identities that turn an idea into something people recognise at a glance.</p>
+        <ul><li>Posters &amp; banners</li><li>Event branding</li><li>Ticket &amp; pass design</li></ul>
+      </article>
+      <article class="cap">
+        <span class="cap-n">02</span>
+        <h3>Photography</h3>
+        <p>Sports meets, concerts, ceremonies and portraits, captured with timing, light and a feel for the moment that matters.</p>
+        <ul><li>Event coverage</li><li>Sports &amp; action</li><li>Portraits</li></ul>
+      </article>
+      <article class="cap">
+        <span class="cap-n">03</span>
+        <h3>Web Development</h3>
+        <p>Fast, responsive, animated websites for school events and organisations, built to be experienced rather than just read.</p>
+        <ul><li>Event websites</li><li>Portfolio &amp; galleries</li><li>Scroll-driven animation</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 6. MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-row r1"><div class="marquee-inner"><span>Design</span><span class="o">Photography</span><span>Web</span><span class="o">Stories</span><span>Design</span><span class="o">Photography</span><span>Web</span><span class="o">Stories</span></div></div>
+    <div class="marquee-row r2"><div class="marquee-inner"><span class="o">Light</span><span>Colour</span><span class="o">Motion</span><span>Moments</span><span class="o">Light</span><span>Colour</span><span class="o">Motion</span><span>Moments</span></div></div>
+  </section>
+
+</main>
+
+<!-- 7. CONTACT / FOOTER -->
+<footer id="contact" class="contact">
+  <div class="contact-inner">
+    <p class="eyebrow">&#9679; Let&rsquo;s talk</p>
+    <h2 class="contact-title" id="contactTitle">Have an event?<br><em>Let&rsquo;s make it unforgettable.</em></h2>
+    <div class="contact-links" id="contactLinks"></div>
+    <div class="contact-bottom">
+      <span>&copy; <span id="yr">2026</span> Bashana Mihindupriya</span>
+      <span>Dharmapala Vidyalaya Photographic Art Society</span>
+      <a href="#hero" data-cursor>Back to top &uarr;</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="data/projects.js"></script>
+<script src="js/core.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>

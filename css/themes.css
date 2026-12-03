@@ -1,0 +1,49 @@
+/* ============ Per-event themes. Each project page takes the look of its event. ============ */
+
+/* ---- Dampal Seya: warm saffron, devotional, calm ---- */
+body.t-dampal-seya{--fg:#fbefd9;--muted:rgba(251,239,217,.66);--line:rgba(240,160,42,.28)}
+body.t-dampal-seya .p-hero{background:radial-gradient(70% 60% at 50% 40%,#3a1f0a 0%,var(--bg) 70%)}
+body.t-dampal-seya .p-title{letter-spacing:.06em;text-transform:uppercase;font-size:clamp(48px,10vw,160px)}
+body.t-dampal-seya .hero-kicker{letter-spacing:.34em}
+body.t-dampal-seya .shot{border-radius:999px 999px 6px 6px}
+body.t-dampal-seya .shot.ph{border-radius:6px}
+body.t-dampal-seya .p-next{background:linear-gradient(135deg,#f0a02a,#b3541e);color:#1a0f06}
+
+/* ---- Sports Meets: bold, condensed, diagonal energy ---- */
+body.t-sports-meet-2025,body.t-sports-meet-2026{--font-display:var(--tf);--fg:#fff;--muted:rgba(255,255,255,.66)}
+body.t-sports-meet-2025 .p-title,body.t-sports-meet-2026 .p-title{text-transform:uppercase;font-style:italic;line-height:.86;letter-spacing:.01em;transform:skewX(-8deg)}
+body.t-sports-meet-2025 .p-title .mask,body.t-sports-meet-2026 .p-title .mask{padding:.04em .18em}
+body.t-sports-meet-2025 .p-hero::before,body.t-sports-meet-2026 .p-hero::before{content:"";position:absolute;inset:0;z-index:0;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(255,255,255,.035) 120px 124px)}
+body.t-sports-meet-2025 .hero-year,body.t-sports-meet-2026 .hero-year{position:static;transform:none;display:block;margin-top:22px;font-size:clamp(28px,3vw,48px);letter-spacing:.4em;color:var(--accent)}
+body.t-sports-meet-2025 .p-marquee,body.t-sports-meet-2026 .p-marquee{background:var(--accent);border:0;transform:rotate(-1.6deg) scale(1.04);margin:60px 0}
+body.t-sports-meet-2025 .p-marquee-inner span,body.t-sports-meet-2026 .p-marquee-inner span{color:var(--bg);font-style:italic;text-transform:uppercase}
+body.t-sports-meet-2025 .p-marquee-inner span.o,body.t-sports-meet-2026 .p-marquee-inner span.o{-webkit-text-stroke:1.5px var(--bg);color:transparent}
+body.t-sports-meet-2025 .shot,body.t-sports-meet-2026 .shot{border-radius:0;transform:skewY(-1.2deg)}
+body.t-sports-meet-2025{--c2:#fff}
+body.t-sports-meet-2025 .p-next{color:#fff}
+body.t-sports-meet-2026 .p-next{color:#060b1c}
+body.t-sports-meet-2026 .p-facts span,body.t-sports-meet-2026 .hero-kicker{color:#ffd23f}
+
+/* ---- Blending Beatz: luxury Angampora, antique gold + maroon ---- */
+body.t-blending-beatz{--fg:#F1E5CF;--muted:rgba(241,229,207,.66);--line:rgba(197,154,82,.32)}
+body.t-blending-beatz .p-hero{background:radial-gradient(60% 55% at 50% 50%,rgba(100,30,36,.55) 0%,var(--bg) 72%)}
+body.t-blending-beatz .p-title{text-transform:uppercase;letter-spacing:.08em;font-weight:800;font-size:clamp(44px,9vw,150px);background:linear-gradient(180deg,#f0d8a0 0%,#C59A52 48%,#8a6a2f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.t-blending-beatz .hero-tag{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,34px);letter-spacing:.08em}
+body.t-blending-beatz .hero-kicker,body.t-blending-beatz .p-facts span,body.t-blending-beatz .eyebrow{color:#C59A52}
+body.t-blending-beatz .story-copy p{font-family:"Cormorant Garamond",serif;font-weight:500}
+body.t-blending-beatz .story-copy p+p{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,1.8vw,28px)}
+body.t-blending-beatz .shot{border:1px solid rgba(197,154,82,.55);padding:8px;background:#1d1917;border-radius:0}
+body.t-blending-beatz .shot.ph{padding:0}
+body.t-blending-beatz .p-next{background:#641E24;color:#F1E5CF}
+body.t-blending-beatz .next-title{color:#C59A52}
+body.t-blending-beatz .gallery-head h2 em{color:#C59A52}
+
+/* ---- ROAR 26: lion, gold on charcoal, ember orange ---- */
+body.t-roar-26{--fg:#f6ead2;--muted:rgba(246,234,210,.64);--line:rgba(217,164,65,.3)}
+body.t-roar-26 .p-hero{background:radial-gradient(65% 55% at 50% 55%,rgba(255,106,26,.22) 0%,var(--bg) 70%)}
+body.t-roar-26 .p-title{text-transform:uppercase;font-weight:800;letter-spacing:.14em;font-size:clamp(64px,15vw,260px);background:linear-gradient(180deg,#fff0b8 0%,#d9a441 45%,#a0661c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.t-roar-26 .hero-tag{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,34px)}
+body.t-roar-26 .story-copy p{font-family:"Cormorant Garamond",serif;font-weight:500}
+body.t-roar-26 .shot{border-radius:0;box-shadow:0 0 0 1px rgba(217,164,65,.4)}
+body.t-roar-26 .p-next{background:linear-gradient(180deg,#d9a441,#ff6a1a);color:#0b0907}
+body.t-roar-26 .gallery-head h2 em{color:#ff6a1a}
